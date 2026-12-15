@@ -2,9 +2,9 @@
 
 Third-year **Computer Engineering** student at **Chulalongkorn University** and **Developer** on the **Engineering Student Committee (ESC)**. I like turning ideas into working software across full-stack web, distributed systems, applied ML/CV, hardware/graphics, and interactive games.
 
-- 🔭 Currently building **TheRanking**, **Eventory**, and **BogBank**, plus internal platforms for **ESC**
-- ⚡ Exploring distributed architectures, ML/platform engineering, graphics/shaders, and game mechanics
-- 📫 Reach me at <a href="mailto:ppiboolvorakul@gmail.com">ppiboolvorakul@gmail.com</a> • <a href="https://www.linkedin.com/in/PPeeravas" target="_blank">LinkedIn</a> • Pronouns: `He/Him`
+- Currently building **TheRanking**, **Eventory**, and **BogBank**, plus internal platforms for **ESC**
+- Exploring distributed architectures, ML/platform engineering, graphics/shaders, and game mechanics
+- Reach me at <a href="mailto:ppiboolvorakul@gmail.com">ppiboolvorakul@gmail.com</a> • <a href="https://www.linkedin.com/in/PPeeravas" target="_blank">LinkedIn</a> • Pronouns: `He/Him`
 
 ---
 
@@ -22,6 +22,6 @@ Third-year **Computer Engineering** student at **Chulalongkorn University** and 
 
 When I step away from code and system design, I play music and open Pokémon cards:
 
-- 🎵 **Music Channel:** <a href="https://www.youtube.com/@peem5071/videos" target="_blank">YouTube (@peem5071)</a>
-- 🃏 **Pokémon Cards & Hobby:** <a href="https://www.youtube.com/@peemopencards" target="_blank">Peemopencards</a>
-- 📺 **More Content:** <a href="https://www.youtube.com/@ppeeravas" target="_blank">@ppeeravas</a>
+- **Music Channel:** <a href="https://www.youtube.com/@peem5071/videos" target="_blank">YouTube (@peem5071)</a>
+- **Pokémon Cards & Hobby:** <a href="https://www.youtube.com/@peemopencards" target="_blank">Peemopencards</a>
+- **More Content:** <a href="https://www.youtube.com/@ppeeravas" target="_blank">@ppeeravas</a>
